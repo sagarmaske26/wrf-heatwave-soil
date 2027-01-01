@@ -1,4 +1,4 @@
-# Effect of Soil Moisture on the July 2022 European Heatwave: A WRF Sensitivity Study
+# Dry Soil, Hotter Heatwave: A WRF Sensitivity Study
 
 **Question:** how much hotter or cooler does a heatwave get if the soil starts drier or wetter?
 
