@@ -1,0 +1,11 @@
+# model output and run files
+*.nc
+*.grib2
+wrfout_*
+wrfinput_*
+wrfbdy_*
+wrfrst_*
+runs/
+*.log
+__pycache__/
+.ipynb_checkpoints/
